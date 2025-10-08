@@ -1,0 +1,89 @@
+/* Write your CSS here */
+.no-active-heading {
+  color: #64748b;
+  font-family: Roboto;
+  font-size: 30px;
+  text-align: center;
+  font-weight: 400;
+  align-self: flex-start;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 90%;
+}
+.registration-closed-img {
+  width: 80%;
+  max-width: 393px;
+}
+.registration-closed-heading {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 30px;
+  color: #323f4b;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 0px;
+  margin-top: 30px;
+}
+.registration-closed-para {
+  text-align: center;
+  font-family: Roboto;
+  line-height: 1.7;
+  font-size: 20px;
+  color: #475569;
+  font-weight: 400;
+  margin: 0px;
+  margin-top: 15px;
+}
+.regestered-img {
+  width: 80%;
+  max-width: 100px;
+}
+.regestered-heading {
+  text-align: center;
+  color: #323f4b;
+  font-size: 25px;
+  font-family: Roboto;
+  font-weight: 600;
+  margin: 0px;
+  margin-top: 40px;
+}
+.yet-to-register-img {
+  width: 90%;
+  max-width: 460px;
+}
+.register-para {
+  text-align: center;
+  font-family: Roboto;
+  line-height: 1.7;
+  font-size: 20px;
+  color: #64748b;
+  font-weight: 400;
+  margin: 0px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+.register-button {
+  background-color: #0967d2;
+  color: #f8fafc;
+  width: 90%;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: bold;
+  padding-bottom: 8px;
+  padding-top: 8px;
+}
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  width: 40%;
+  height: 100vh;
+}
